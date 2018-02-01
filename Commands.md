@@ -6,7 +6,7 @@
 | --------- | --------- |
 | Permission | 3 |
 | Group | GUILDADMIN |
-| Aliases | - autochan</br>- ac</br>- autochans |
+| Aliases | autochan, ac, autochans |
 
 **Usage**
 
@@ -25,7 +25,7 @@ zb:autochannel list
 | --------- | --------- |
 | Permission | 999 |
 | Group | ADMIN |
-| Aliases | - bcast</br>- bc |
+| Aliases | bcast, bc |
 
 **Usage**
 
@@ -43,7 +43,7 @@ zb:broadcast all <msg>
 | --------- | --------- |
 | Permission | 0 |
 | Group | MISC |
-| Aliases | - whois</br>- whatis</br>- identify |
+| Aliases | whois, whatis, identify |
 
 **Usage**
 
@@ -78,7 +78,7 @@ zb:restart
 | --------- | --------- |
 | Permission | 2 |
 | Group | MODERATION |
-| Aliases | - moveall</br>- mv |
+| Aliases | moveall, mv |
 
 **Usage**
 
@@ -95,7 +95,7 @@ zb:mvall <channel>
 | --------- | --------- |
 | Permission | 0 |
 | Group | MISC |
-| Aliases | - guildstats</br>- server |
+| Aliases | guildstats, server |
 
 **Usage**
 
@@ -112,7 +112,7 @@ zb:guild
 | --------- | --------- |
 | Permission | 0 |
 | Group | CHAT |
-| Aliases | - poll |
+| Aliases | poll |
 
 **Usage**
 
@@ -130,7 +130,7 @@ zb:vote close
 | --------- | --------- |
 | Permission | 0 |
 | Group | CHAT |
-| Aliases | - q |
+| Aliases | q |
 
 **Usage**
 
@@ -147,7 +147,7 @@ zb:user <messageID>
 | --------- | --------- |
 | Permission | 0 |
 | Group | MISC |
-| Aliases | - member</br>- userinfo</br>- uinfo</br>- profile |
+| Aliases | member, userinfo, uinfo, profile |
 
 **Usage**
 
@@ -165,7 +165,7 @@ zb:user
 | --------- | --------- |
 | Permission | 5 |
 | Group | GUILDADMIN |
-| Aliases | - guildrole</br>- joinrole |
+| Aliases | guildrole, joinrole |
 
 **Usage**
 
@@ -183,7 +183,7 @@ zb:autorole reset
 | --------- | --------- |
 | Permission | 0 |
 | Group | MISC |
-| Aliases | - about |
+| Aliases | about |
 
 **Usage**
 
@@ -217,7 +217,7 @@ no help
 | --------- | --------- |
 | Permission | 5 |
 | Group | SETTING |
-| Aliases | - permroles</br>- perm</br>- permlvl |
+| Aliases | permroles, perm, permlvl |
 
 **Usage**
 
@@ -236,7 +236,7 @@ zb:perms reset <lvl>
 | --------- | --------- |
 | Permission | 999 |
 | Group | SETTING |
-| Aliases | - playing</br>- botmsg |
+| Aliases | playing, botmsg |
 
 **Usage**
 
@@ -256,7 +256,7 @@ zb:game reset
 | --------- | --------- |
 | Permission | 2 |
 | Group | CHAT |
-| Aliases | - saymsg |
+| Aliases | saymsg |
 
 **Usage**
 
@@ -276,7 +276,7 @@ zb:say colors
 | --------- | --------- |
 | Permission | 999 |
 | Group | ADMIN |
-| Aliases | - evaluate</br>- exec |
+| Aliases | evaluate, exec |
 
 **Usage**
 
@@ -294,7 +294,7 @@ zb:eval objects
 | --------- | --------- |
 | Permission | 5 |
 | Group | GUILDADMIN |
-| Aliases | - pre</br>- guildpre</br>- guildprefix |
+| Aliases | pre, guildpre, guildprefix |
 
 **Usage**
 
@@ -312,7 +312,7 @@ zb:prefix
 | --------- | --------- |
 | Permission | 4 |
 | Group | MODERATION |
-| Aliases | - purge</br>- clean |
+| Aliases | purge, clean |
 
 **Usage**
 
@@ -331,7 +331,7 @@ zb:prefix
 | --------- | --------- |
 | Permission | 4 |
 | Group | MODERATION |
-| Aliases | - rep |
+| Aliases | rep |
 
 **Usage**
 
@@ -349,7 +349,7 @@ zb:report list <ID/Mention>
 | --------- | --------- |
 | Permission | 4 |
 | Group | SETTING |
-| Aliases | - cmdlog |
+| Aliases | cmdlog |
 
 **Usage**
 
@@ -366,7 +366,7 @@ zb:cmdlogchan <channel>
 | --------- | --------- |
 | Permission | 4 |
 | Group | SETTING |
-| Aliases | - voicelog |
+| Aliases | voicelog |
 
 **Usage**
 
