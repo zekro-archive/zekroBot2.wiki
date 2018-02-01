@@ -321,3 +321,57 @@ zb:clear <ammount>
 zb:clear <ammount> <user>
 zb:prefix
 ```
+
+
+### report
+
+> Report a user or get information about recent reports
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | MODERATION |
+| Aliases | - rep |
+
+**Usage**
+
+```php
+zb:report <VictimID/Mention>
+zb:report list <ID/Mention>
+```
+
+
+### cmdlogchan
+
+> Set command log channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | - cmdlog |
+
+**Usage**
+
+```php
+zb:cmdlogchan <channel>
+```
+
+
+### voicelogchan
+
+> Set voice log channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | - voicelog |
+
+**Usage**
+
+```php
+zb:voicelogchan <channel>
+```
+
+
