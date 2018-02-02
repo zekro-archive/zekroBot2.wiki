@@ -375,3 +375,20 @@ zb:voicelogchan <channel>
 ```
 
 
+### stups
+
+> Send someone a nudge with the bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | nudge, msg, pn |
+
+**Usage**
+
+```php
+zb:stups <user> <message>
+```
+
+
