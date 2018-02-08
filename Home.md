@@ -3,6 +3,7 @@
 - [**Commands**](https://github.com/zekroTJA/zekroBot2/wiki/Commands)
 - [**Installation (Self-Hosting)**](https://github.com/zekroTJA/zekroBot2/wiki/Instalation-(Self-Hosting))
 - [**Modules**](https://github.com/zekroTJA/zekroBot2/wiki/Modules)
+- [**Config Explaination**](https://github.com/zekroTJA/zekroBot2/wiki/Config-Explaination)
 
 ---
 
