@@ -35,6 +35,23 @@ zb:broadcast all <msg>
 ```
 
 
+### bf
+
+> Execute some brainfuck code
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | brainfuck, bfck |
+
+**Usage**
+
+```php
+zb:bf -c <code> [-i "<input>"] [-v] [-b <cellsize>]
+```
+
+
 ### id
 
 > Get elements by ID or IDs of elements
@@ -389,6 +406,64 @@ zb:voicelogchan <channel>
 
 ```php
 zb:stups <user> <message>
+```
+
+
+### bug
+
+> Get info how to submit a bug or suggestion
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | suggestion, bugreport, issue |
+
+**Usage**
+
+```php
+zb:bug
+```
+
+
+### xp
+
+> Get information about your level status and guilds best list
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | lvl, level |
+
+**Usage**
+
+```php
+zb:xp
+zb:xp <user>
+zb:xp list
+```
+
+
+### rand6
+
+> Play RANDOM6SIEGEÂ© game
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | r, r6 |
+
+**Usage**
+
+```php
+zb:rand6 d
+zb:rand6 a
+zb:rand6 r
+zb:rand6 list
+zb:rand6 listops
+zb:rand6 help
 ```
 
 
