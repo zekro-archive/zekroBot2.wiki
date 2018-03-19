@@ -1,4 +1,41 @@
-### autochannel
+# Commands index
+
+- [autochannel](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autochannel)
+- [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
+- [bf](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bf)
+- [id](https://github.com/zekroTJA/zekroBot2/wiki/Commands#id)
+- [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
+- [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
+- [guild](https://github.com/zekroTJA/zekroBot2/wiki/Commands#guild)
+- [vote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vote)
+- [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
+- [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
+- [autorole](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autorole)
+- [info](https://github.com/zekroTJA/zekroBot2/wiki/Commands#info)
+- [test](https://github.com/zekroTJA/zekroBot2/wiki/Commands#test)
+- [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
+- [game](https://github.com/zekroTJA/zekroBot2/wiki/Commands#game)
+- [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
+- [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
+- [prefix](https://github.com/zekroTJA/zekroBot2/wiki/Commands#prefix)
+- [clear](https://github.com/zekroTJA/zekroBot2/wiki/Commands#clear)
+- [report](https://github.com/zekroTJA/zekroBot2/wiki/Commands#report)
+- [cmdlogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cmdlogchan)
+- [voicelogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#voicelogchan)
+- [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
+- [bug](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bug)
+- [xp](https://github.com/zekroTJA/zekroBot2/wiki/Commands#xp)
+- [rand6](https://github.com/zekroTJA/zekroBot2/wiki/Commands#rand6)
+- [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
+- [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
+- [suggest](https://github.com/zekroTJA/zekroBot2/wiki/Commands#suggest)
+
+
+---
+
+# Commands
+
+## autochannel
 
 > Manage automatic voice channels
 
@@ -17,7 +54,7 @@ zb:autochannel list
 ```
 
 
-### broadcast
+## broadcast
 
 > Send messages to all servers or server owners
 
@@ -35,7 +72,7 @@ zb:broadcast all <msg>
 ```
 
 
-### bf
+## bf
 
 > Execute some brainfuck code
 
@@ -52,7 +89,7 @@ zb:bf -c <code> [-i "<input>"] [-v] [-b <cellsize>]
 ```
 
 
-### id
+## id
 
 > Get elements by ID or IDs of elements
 
@@ -70,7 +107,7 @@ zb:id <name>
 ```
 
 
-### restart
+## restart
 
 > Restart the bot
 
@@ -87,7 +124,7 @@ zb:restart
 ```
 
 
-### mvall
+## mvall
 
 > Move all members in current channel to another
 
@@ -104,7 +141,7 @@ zb:mvall <channel>
 ```
 
 
-### guild
+## guild
 
 > Get information about guild
 
@@ -121,7 +158,7 @@ zb:guild
 ```
 
 
-### vote
+## vote
 
 > Create a vote
 
@@ -139,7 +176,7 @@ zb:vote close
 ```
 
 
-### quote
+## quote
 
 > Quote a message of any channel in the guild
 
@@ -156,7 +193,7 @@ zb:user <messageID>
 ```
 
 
-### user
+## user
 
 > Get information about user on guild
 
@@ -174,7 +211,7 @@ zb:user
 ```
 
 
-### autorole
+## autorole
 
 > Set the role users will automatically get after joining the guild
 
@@ -192,7 +229,7 @@ zb:autorole reset
 ```
 
 
-### info
+## info
 
 > Get info about the bot
 
@@ -209,7 +246,7 @@ zb:info
 ```
 
 
-### test
+## test
 
 > Just for testing purposes
 
@@ -226,7 +263,7 @@ no help
 ```
 
 
-### perms
+## perms
 
 > Set the permission levels for specific roles
 
@@ -245,7 +282,7 @@ zb:perms reset <lvl>
 ```
 
 
-### game
+## game
 
 > Set messages the bot should show in playing text
 
@@ -265,7 +302,7 @@ zb:game reset
 ```
 
 
-### say
+## say
 
 > Send an embed message with the bot
 
@@ -285,7 +322,7 @@ zb:say colors
 ```
 
 
-### eval
+## eval
 
 > evaluate code with this command
 
@@ -303,7 +340,7 @@ zb:eval objects
 ```
 
 
-### prefix
+## prefix
 
 > Register a guild specific prefix
 
@@ -321,7 +358,7 @@ zb:prefix
 ```
 
 
-### clear
+## clear
 
 > Clear an ammount of messages in a chat
 
@@ -340,7 +377,7 @@ zb:prefix
 ```
 
 
-### report
+## report
 
 > Report a user or get information about recent reports
 
@@ -358,7 +395,7 @@ zb:report list <ID/Mention>
 ```
 
 
-### cmdlogchan
+## cmdlogchan
 
 > Set command log channel
 
@@ -375,7 +412,7 @@ zb:cmdlogchan <channel>
 ```
 
 
-### voicelogchan
+## voicelogchan
 
 > Set voice log channel
 
@@ -392,7 +429,7 @@ zb:voicelogchan <channel>
 ```
 
 
-### stups
+## stups
 
 > Send someone a nudge with the bot
 
@@ -409,7 +446,7 @@ zb:stups <user> <message>
 ```
 
 
-### bug
+## bug
 
 > Get info how to submit a bug or suggestion
 
@@ -426,7 +463,7 @@ zb:bug
 ```
 
 
-### xp
+## xp
 
 > Get information about your level status and guilds best list
 
@@ -445,9 +482,9 @@ zb:xp list
 ```
 
 
-### rand6
+## rand6
 
-> Play RANDOM6SIEGE© game
+> Play RANDOM6SIEGEÂ© game
 
 | | |
 | --------- | --------- |
@@ -467,7 +504,7 @@ zb:rand6 help
 ```
 
 
-### music
+## music
 
 > Play music from youtube with the bot
 
@@ -484,7 +521,7 @@ zb:music
 ```
 
 
-### gif
+## gif
 
 > Display some gifs from giphy
 
@@ -501,7 +538,7 @@ zb:gif <search query> (<index>)
 ```
 
 
-### suggest
+## suggest
 
 > Submit your guggestions about this bot
 
@@ -516,3 +553,4 @@ zb:gif <search query> (<index>)
 ```php
 zb:suggest <message>
 ```
+
