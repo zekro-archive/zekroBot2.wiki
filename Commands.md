@@ -447,7 +447,7 @@ zb:xp list
 
 ### rand6
 
-> Play RANDOM6SIEGEÂ© game
+> Play RANDOM6SIEGE© game
 
 | | |
 | --------- | --------- |
@@ -467,3 +467,52 @@ zb:rand6 help
 ```
 
 
+### music
+
+> Play music from youtube with the bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | m |
+
+**Usage**
+
+```php
+zb:music
+```
+
+
+### gif
+
+> Display some gifs from giphy
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:gif <search query> (<index>)
+```
+
+
+### suggest
+
+> Submit your guggestions about this bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | wish |
+
+**Usage**
+
+```php
+zb:suggest <message>
+```
