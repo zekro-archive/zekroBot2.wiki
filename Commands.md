@@ -13,6 +13,9 @@
 - [guild](https://github.com/zekroTJA/zekroBot2/wiki/Commands#guild)
 - [id](https://github.com/zekroTJA/zekroBot2/wiki/Commands#id)
 - [info](https://github.com/zekroTJA/zekroBot2/wiki/Commands#info)
+- [joinmsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#joinmsg)
+- [leavemsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#leavemsg)
+- [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
 - [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
 - [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
@@ -264,6 +267,58 @@ zb:id <name>
 
 ```php
 zb:info
+```
+
+
+## joinmsg
+
+> Set a message appearing in notification channel when new member joins the guild
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | joinmessage |
+
+**Usage**
+
+```php
+zb:joinmsg <message ([m] -> member, [g] -> guild>
+```
+
+
+## leavemsg
+
+> Set a message appearing in notification channel when member leaves the guild
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | leavemessage |
+
+**Usage**
+
+```php
+zb:leavemsg <message ([m] -> member, [g] -> guild>
+```
+
+
+## msgchan
+
+> Set a text channel as notification message channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | notifychan |
+
+**Usage**
+
+```php
+zb:msgchan (<name/ID>)
+zb:msgchan reset
 ```
 
 
