@@ -2,6 +2,7 @@
 
 - [autochannel](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autochannel)
 - [autorole](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autorole)
+- [ban](https://github.com/zekroTJA/zekroBot2/wiki/Commands#ban)
 - [bf](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bf)
 - [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
 - [bug](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bug)
@@ -14,6 +15,7 @@
 - [id](https://github.com/zekroTJA/zekroBot2/wiki/Commands#id)
 - [info](https://github.com/zekroTJA/zekroBot2/wiki/Commands#info)
 - [joinmsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#joinmsg)
+- [kick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#kick)
 - [leavemsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#leavemsg)
 - [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
@@ -29,6 +31,7 @@
 - [suggest](https://github.com/zekroTJA/zekroBot2/wiki/Commands#suggest)
 - [test](https://github.com/zekroTJA/zekroBot2/wiki/Commands#test)
 - [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
+- [vkick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vkick)
 - [voicelogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#voicelogchan)
 - [vote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vote)
 - [xp](https://github.com/zekroTJA/zekroBot2/wiki/Commands#xp)
@@ -72,6 +75,23 @@ zb:autochannel list
 ```php
 zb:autorole <role>
 zb:autorole reset
+```
+
+
+## ban
+
+> Ban a member from the guild with reason and entry in reports database
+
+| | |
+| --------- | --------- |
+| Permission | 5 |
+| Group | GUILDADMIN |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:ban <Member mention/ID> <reason>
 ```
 
 
@@ -284,6 +304,23 @@ zb:info
 
 ```php
 zb:joinmsg <message ([m] -> member, [g] -> guild>
+```
+
+
+## kick
+
+> Kick a member from the guild with reason and entry in reports database
+
+| | |
+| --------- | --------- |
+| Permission | 5 |
+| Group | GUILDADMIN |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:kick <Member mention/ID> <reason>
 ```
 
 
@@ -555,6 +592,23 @@ no help
 ```php
 zb:user <user>
 zb:user
+```
+
+
+## vkick
+
+> Kick a member out of its current voice channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | MODERATION |
+| Aliases | voicekick |
+
+**Usage**
+
+```php
+zb:vkick <Member mention/ID/name>
 ```
 
 
