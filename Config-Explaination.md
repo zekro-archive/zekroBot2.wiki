@@ -4,6 +4,26 @@
 ```
 Your Discord Bot Token you will get from [**Discord Developer Page**](https://discordapp.com/developers/applications/me).
 
+### Giphy Key:
+
+```js
+"giphy_key": ""
+```
+
+If you want to use the `zb:gif` command, you need to add your giphy API key.  
+**How to get the key?**  
+Just go to [**this site**](https://developers.giphy.com/dashboard/) and click on `Create an App`. Then give the child a name and after that, you'll get displayed your API key, which you need to enter here in the config.
+
+### Giphy Key:
+
+```js
+"youtube_api_key": ""
+```
+
+For playing music with the bot, there is no key needed, but if you want to play YouTube playlists, you'll need to enter a Google API key to access the YouTube Data APi to get the videos out of the playlist.
+
+[**Here**](https://zekro.de/gist?g=ytapikey) you can find a simple guide how to create a YouTube API key.
+
 ### Prefix
 ```js
 "prefix": "zb:"
