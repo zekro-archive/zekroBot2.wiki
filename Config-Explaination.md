@@ -14,7 +14,7 @@ If you want to use the `zb:gif` command, you need to add your giphy API key.
 **How to get the key?**  
 Just go to [**this site**](https://developers.giphy.com/dashboard/) and click on `Create an App`. Then give the child a name and after that, you'll get displayed your API key, which you need to enter here in the config.
 
-### Giphy Key:
+### YouTube Key:
 
 ```js
 "youtube_api_key": ""
