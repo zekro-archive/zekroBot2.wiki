@@ -10,7 +10,7 @@ This is a quick guide how to set up the bot for your guild after invitation.
 
 # Channels
 
-When the bot joins the guid, it creates automatically a categorie with the name `zekroBot2` with three channels in it:
+When the bot joins the guild, it creates automatically a categorie with the name `zekroBot2` with three channels in it:
 - `#commands`
 - `#voicelog`
 - `#cmdlog`
