@@ -6,6 +6,7 @@
 - [bf](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bf)
 - [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
 - [bug](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bug)
+- [cat](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cat)
 - [clear](https://github.com/zekroTJA/zekroBot2/wiki/Commands#clear)
 - [cmdlogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cmdlogchan)
 - [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
@@ -17,6 +18,7 @@
 - [joinmsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#joinmsg)
 - [kick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#kick)
 - [leavemsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#leavemsg)
+- [link](https://github.com/zekroTJA/zekroBot2/wiki/Commands#link)
 - [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
 - [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
@@ -144,6 +146,23 @@ zb:broadcast all <msg>
 
 ```php
 zb:bug
+```
+
+
+## cat
+
+> ðŸ˜¼
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | cats |
+
+**Usage**
+
+```php
+zb:cat
 ```
 
 
@@ -338,6 +357,25 @@ zb:kick <Member mention/ID> <reason>
 
 ```php
 zb:leavemsg <message ([m] -> member, [g] -> guild>
+```
+
+
+## link
+
+> Link voice channels with text channels
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | ln |
+
+**Usage**
+
+```php
+zb:link <vchan> <tchan>
+zb:link reset <vchan> <tchan>
+zb:link list
 ```
 
 
