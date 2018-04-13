@@ -22,6 +22,7 @@
 - [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
 - [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
+- [pastebin](https://github.com/zekroTJA/zekroBot2/wiki/Commands#pastebin)
 - [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
 - [prefix](https://github.com/zekroTJA/zekroBot2/wiki/Commands#prefix)
 - [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
@@ -429,6 +430,23 @@ zb:music
 ```php
 zb:mvall <channel>
 ```
+
+
+## pastebin
+
+> Paste some code on pastebin
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | SETTING |
+| Aliases | paste |
+
+**Usage**
+
+```php
+zb:pastebin [-t="some title"] [-l=language] <your code here>
+// Available languages are listed on https://pastebin.com/api#5.```
 
 
 ## perms
