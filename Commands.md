@@ -22,6 +22,7 @@
 - [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
 - [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
+- [passgen](https://github.com/zekroTJA/zekroBot2/wiki/Commands#passgen)
 - [pastebin](https://github.com/zekroTJA/zekroBot2/wiki/Commands#pastebin)
 - [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
 - [prefix](https://github.com/zekroTJA/zekroBot2/wiki/Commands#prefix)
@@ -129,8 +130,7 @@ zb:bf -c <code> [-i "<input>"] [-v] [-b <cellsize>]
 
 ```php
 zb:broadcast owners <msg>
-zb:broadcast all <msg>
-```
+zb:broadcast all <msg>```
 
 
 ## bug
@@ -432,6 +432,28 @@ zb:mvall <channel>
 ```
 
 
+## passgen
+
+> Generatr a random and safe password with some parameters
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | password, pw |
+
+**Usage**
+
+```php
+zb:passgen <length> <charset as RegExpr OR Safety Level>
+Safety Levels:
+0 - ver simple
+1 - simple
+2 - normal
+3 - heavy
+4 - ultra heavy```
+
+
 ## pastebin
 
 > Paste some code on pastebin
@@ -439,14 +461,15 @@ zb:mvall <channel>
 | | |
 | --------- | --------- |
 | Permission | 0 |
-| Group | SETTING |
+| Group | MISC |
 | Aliases | paste |
 
 **Usage**
 
 ```php
 zb:pastebin [-t="some title"] [-l=language] <your code here>
-// Available languages are listed on https://pastebin.com/api#5.```
+// Available languages are listed on https://pastebin.com/api#5.
+```
 
 
 ## perms
