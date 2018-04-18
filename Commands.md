@@ -18,6 +18,7 @@
 - [joinmsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#joinmsg)
 - [kick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#kick)
 - [leavemsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#leavemsg)
+- [lewd](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lewd)
 - [link](https://github.com/zekroTJA/zekroBot2/wiki/Commands#link)
 - [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
@@ -358,6 +359,24 @@ zb:kick <Member mention/ID> <reason>
 
 ```php
 zb:leavemsg <message ([m] -> member, [g] -> guild>
+```
+
+
+## lewd
+
+> [R18 | NSFW]  ðŸ’¦
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | hentai |
+
+**Usage**
+
+```php
+zb:lewd
+zb:lewd enable/disable
 ```
 
 
