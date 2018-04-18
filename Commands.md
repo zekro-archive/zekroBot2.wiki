@@ -35,6 +35,7 @@
 - [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
 - [suggest](https://github.com/zekroTJA/zekroBot2/wiki/Commands#suggest)
 - [test](https://github.com/zekroTJA/zekroBot2/wiki/Commands#test)
+- [urbandict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#urbandict)
 - [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
 - [vkick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vkick)
 - [voicelogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#voicelogchan)
@@ -672,6 +673,24 @@ zb:suggest <message>
 
 ```php
 no help
+```
+
+
+## urbandict
+
+> Get a definition from urban dictionary
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | udict, ud |
+
+**Usage**
+
+```php
+zb:urbandict
+zb:urbandict <query> (-i=<index>)
 ```
 
 
