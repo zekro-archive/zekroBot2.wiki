@@ -8,66 +8,66 @@
 
 - [autochannel](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autochannel)
 - [autorole](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autorole)
-- [prefix](https://github.com/zekroTJA/zekroBot2/wiki/Commands#prefix)
-- [kick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#kick)
 - [ban](https://github.com/zekroTJA/zekroBot2/wiki/Commands#ban)
-
-### ADMIN
-
-- [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
-- [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
-- [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
+- [kick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#kick)
+- [prefix](https://github.com/zekroTJA/zekroBot2/wiki/Commands#prefix)
 
 ### MISC
 
 - [bf](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bf)
-- [id](https://github.com/zekroTJA/zekroBot2/wiki/Commands#id)
-- [guild](https://github.com/zekroTJA/zekroBot2/wiki/Commands#guild)
-- [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
-- [info](https://github.com/zekroTJA/zekroBot2/wiki/Commands#info)
 - [bug](https://github.com/zekroTJA/zekroBot2/wiki/Commands#bug)
-- [xp](https://github.com/zekroTJA/zekroBot2/wiki/Commands#xp)
+- [guild](https://github.com/zekroTJA/zekroBot2/wiki/Commands#guild)
+- [id](https://github.com/zekroTJA/zekroBot2/wiki/Commands#id)
+- [info](https://github.com/zekroTJA/zekroBot2/wiki/Commands#info)
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
-- [pastebin](https://github.com/zekroTJA/zekroBot2/wiki/Commands#pastebin)
 - [passgen](https://github.com/zekroTJA/zekroBot2/wiki/Commands#passgen)
+- [pastebin](https://github.com/zekroTJA/zekroBot2/wiki/Commands#pastebin)
+- [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
+- [xp](https://github.com/zekroTJA/zekroBot2/wiki/Commands#xp)
+
+### ADMIN
+
+- [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
+- [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
+- [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
+
+### FUN
+
+- [cat](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cat)
+- [lewd](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lewd)
+- [rand6](https://github.com/zekroTJA/zekroBot2/wiki/Commands#rand6)
 
 ### MODERATION
 
-- [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
 - [clear](https://github.com/zekroTJA/zekroBot2/wiki/Commands#clear)
+- [mvall](https://github.com/zekroTJA/zekroBot2/wiki/Commands#mvall)
 - [report](https://github.com/zekroTJA/zekroBot2/wiki/Commands#report)
 - [vkick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vkick)
 
+### SETTING
+
+- [cmdlogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cmdlogchan)
+- [game](https://github.com/zekroTJA/zekroBot2/wiki/Commands#game)
+- [joinmsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#joinmsg)
+- [leavemsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#leavemsg)
+- [link](https://github.com/zekroTJA/zekroBot2/wiki/Commands#link)
+- [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
+- [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
+- [voicelogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#voicelogchan)
+
 ### CHAT
 
-- [vote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vote)
+- [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
 - [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
 - [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
 - [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
-- [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
 - [suggest](https://github.com/zekroTJA/zekroBot2/wiki/Commands#suggest)
 - [urbandict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#urbandict)
+- [vote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vote)
 
 ### DEBUG
 
 - [test](https://github.com/zekroTJA/zekroBot2/wiki/Commands#test)
-
-### SETTING
-
-- [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
-- [game](https://github.com/zekroTJA/zekroBot2/wiki/Commands#game)
-- [cmdlogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cmdlogchan)
-- [voicelogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#voicelogchan)
-- [msgchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#msgchan)
-- [joinmsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#joinmsg)
-- [leavemsg](https://github.com/zekroTJA/zekroBot2/wiki/Commands#leavemsg)
-- [link](https://github.com/zekroTJA/zekroBot2/wiki/Commands#link)
-
-### FUN
-
-- [rand6](https://github.com/zekroTJA/zekroBot2/wiki/Commands#rand6)
-- [cat](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cat)
-- [lewd](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lewd)
 
 
 ---
@@ -76,7 +76,7 @@
 
 ## GUILDADMIN
 
-## autochannel
+### autochannel
 
 > Manage automatic voice channels
 
@@ -95,7 +95,7 @@ zb:autochannel list
 ```
 
 
-## autorole
+### autorole
 
 > Set the role users will automatically get after joining the guild
 
@@ -113,7 +113,41 @@ zb:autorole reset
 ```
 
 
-## prefix
+### ban
+
+> Ban a member from the guild with reason and entry in reports database
+
+| | |
+| --------- | --------- |
+| Permission | 5 |
+| Group | GUILDADMIN |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:ban <Member mention/ID> <reason>
+```
+
+
+### kick
+
+> Kick a member from the guild with reason and entry in reports database
+
+| | |
+| --------- | --------- |
+| Permission | 5 |
+| Group | GUILDADMIN |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:kick <Member mention/ID> <reason>
+```
+
+
+### prefix
 
 > Register a guild specific prefix
 
@@ -131,99 +165,10 @@ zb:prefix
 ```
 
 
-## kick
-
-> Kick a member from the guild with reason and entry in reports database
-
-| | |
-| --------- | --------- |
-| Permission | 5 |
-| Group | GUILDADMIN |
-| Aliases |  |
-
-**Usage**
-
-```php
-zb:kick <Member mention/ID> <reason>
-```
-
-
-## ban
-
-> Ban a member from the guild with reason and entry in reports database
-
-| | |
-| --------- | --------- |
-| Permission | 5 |
-| Group | GUILDADMIN |
-| Aliases |  |
-
-**Usage**
-
-```php
-zb:ban <Member mention/ID> <reason>
-```
-
-
-
-## ADMIN
-
-## broadcast
-
-> Send messages to all servers or server owners
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | ADMIN |
-| Aliases | bcast, bc |
-
-**Usage**
-
-```php
-zb:broadcast owners <msg>
-zb:broadcast all <msg>```
-
-
-## restart
-
-> Restart the bot
-
-| | |
-| --------- | --------- |
-| Permission | 100 |
-| Group | ADMIN |
-| Aliases |  |
-
-**Usage**
-
-```php
-zb:restart
-```
-
-
-## eval
-
-> evaluate code with this command
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | ADMIN |
-| Aliases | evaluate, exec |
-
-**Usage**
-
-```php
-zb:eval <js code>
-zb:eval objects
-```
-
-
 
 ## MISC
 
-## bf
+### bf
 
 > Execute some brainfuck code
 
@@ -240,7 +185,41 @@ zb:bf -c <code> [-i "<input>"] [-v] [-b <cellsize>]
 ```
 
 
-## id
+### bug
+
+> Get info how to submit a bug or suggestion
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | suggestion, bugreport, issue |
+
+**Usage**
+
+```php
+zb:bug
+```
+
+
+### guild
+
+> Get information about guild
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | guildstats, server |
+
+**Usage**
+
+```php
+zb:guild
+```
+
+
+### id
 
 > Get elements by ID or IDs of elements
 
@@ -258,42 +237,7 @@ zb:id <name>
 ```
 
 
-## guild
-
-> Get information about guild
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | MISC |
-| Aliases | guildstats, server |
-
-**Usage**
-
-```php
-zb:guild
-```
-
-
-## user
-
-> Get information about user on guild
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | MISC |
-| Aliases | member, userinfo, uinfo, profile |
-
-**Usage**
-
-```php
-zb:user <user>
-zb:user
-```
-
-
-## info
+### info
 
 > Get info about the bot
 
@@ -310,43 +254,7 @@ zb:info
 ```
 
 
-## bug
-
-> Get info how to submit a bug or suggestion
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | MISC |
-| Aliases | suggestion, bugreport, issue |
-
-**Usage**
-
-```php
-zb:bug
-```
-
-
-## xp
-
-> Get information about your level status and guilds best list
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | MISC |
-| Aliases | lvl, level |
-
-**Usage**
-
-```php
-zb:xp
-zb:xp <user>
-zb:xp list
-```
-
-
-## music
+### music
 
 > Play music from youtube with the bot
 
@@ -363,25 +271,7 @@ zb:music
 ```
 
 
-## pastebin
-
-> Paste some code on pastebin
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | MISC |
-| Aliases | paste |
-
-**Usage**
-
-```php
-zb:pastebin [-t="some title"] [-l=language] <your code here>
-// Available languages are listed on https://pastebin.com/api#5.
-```
-
-
-## passgen
+### passgen
 
 > Generatr a random and safe password with some parameters
 
@@ -403,378 +293,155 @@ Safety Levels:
 4 - ultra heavy```
 
 
+### pastebin
 
-## MODERATION
-
-## mvall
-
-> Move all members in current channel to another
-
-| | |
-| --------- | --------- |
-| Permission | 2 |
-| Group | MODERATION |
-| Aliases | moveall, mv |
-
-**Usage**
-
-```php
-zb:mvall <channel>
-```
-
-
-## clear
-
-> Clear an ammount of messages in a chat
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | MODERATION |
-| Aliases | purge, clean |
-
-**Usage**
-
-```php
-zb:clear <ammount>
-zb:clear <ammount> <user>
-zb:prefix
-```
-
-
-## report
-
-> Report a user or get information about recent reports
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | MODERATION |
-| Aliases | rep |
-
-**Usage**
-
-```php
-zb:report <VictimID/Mention>
-zb:report list <ID/Mention>
-```
-
-
-## vkick
-
-> Kick a member out of its current voice channel
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | MODERATION |
-| Aliases | voicekick |
-
-**Usage**
-
-```php
-zb:vkick <Member mention/ID/name>
-```
-
-
-
-## CHAT
-
-## vote
-
-> Create a vote
+> Paste some code on pastebin
 
 | | |
 | --------- | --------- |
 | Permission | 0 |
-| Group | CHAT |
-| Aliases | poll |
+| Group | MISC |
+| Aliases | paste |
 
 **Usage**
 
 ```php
-zb:vote <title> | <answer 1> | <answer 2> | <...>
-zb:vote close
+zb:pastebin [-t="some title"] [-l=language] <your code here>
+// Available languages are listed on https://pastebin.com/api#5.
 ```
 
 
-## quote
+### user
 
-> Quote a message of any channel in the guild
+> Get information about user on guild
 
 | | |
 | --------- | --------- |
 | Permission | 0 |
-| Group | CHAT |
-| Aliases | q |
+| Group | MISC |
+| Aliases | member, userinfo, uinfo, profile |
 
 **Usage**
 
 ```php
-zb:user <messageID>
+zb:user <user>
+zb:user
 ```
 
 
-## say
+### xp
 
-> Send an embed message with the bot
-
-| | |
-| --------- | --------- |
-| Permission | 2 |
-| Group | CHAT |
-| Aliases | saymsg |
-
-**Usage**
-
-```php
-zb:say <message>
-zb:say -e <message>
-zb:say -e:<color> <message>
-zb:say colors
-```
-
-
-## stups
-
-> Send someone a nudge with the bot
+> Get information about your level status and guilds best list
 
 | | |
 | --------- | --------- |
 | Permission | 0 |
-| Group | CHAT |
-| Aliases | nudge, msg, pn |
+| Group | MISC |
+| Aliases | lvl, level |
 
 **Usage**
 
 ```php
-zb:stups <user> <message>
-```
-
-
-## gif
-
-> Display some gifs from giphy
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | jif |
-
-**Usage**
-
-```php
-zb:gif <search query> (-i=<index>)
-```
-
-
-## suggest
-
-> Submit your guggestions about this bot
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | wish |
-
-**Usage**
-
-```php
-zb:suggest <message>
-```
-
-
-## urbandict
-
-> Get a definition from urban dictionary
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | udict, ud |
-
-**Usage**
-
-```php
-zb:urbandict
-zb:urbandict <query> (-i=<index>)
+zb:xp
+zb:xp <user>
+zb:xp list
 ```
 
 
 
-## DEBUG
+## ADMIN
 
-## test
+### broadcast
 
-> Just for testing purposes
+> Send messages to all servers or server owners
 
 | | |
 | --------- | --------- |
 | Permission | 999 |
-| Group | DEBUG |
+| Group | ADMIN |
+| Aliases | bcast, bc |
+
+**Usage**
+
+```php
+zb:broadcast owners <msg>
+zb:broadcast all <msg>```
+
+
+### eval
+
+> evaluate code with this command
+
+| | |
+| --------- | --------- |
+| Permission | 999 |
+| Group | ADMIN |
+| Aliases | evaluate, exec |
+
+**Usage**
+
+```php
+zb:eval <js code>
+zb:eval objects
+```
+
+
+### restart
+
+> Restart the bot
+
+| | |
+| --------- | --------- |
+| Permission | 100 |
+| Group | ADMIN |
 | Aliases |  |
 
 **Usage**
 
 ```php
-no help
-```
-
-
-
-## SETTING
-
-## perms
-
-> Set the permission levels for specific roles
-
-| | |
-| --------- | --------- |
-| Permission | 5 |
-| Group | SETTING |
-| Aliases | permroles, perm, permlvl |
-
-**Usage**
-
-```php
-zb:perms <LVL>, <role1>, <role2>, ...
-zb:perms list
-zb:perms reset <lvl>
-```
-
-
-## game
-
-> Set messages the bot should show in playing text
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | SETTING |
-| Aliases | playing, botmsg |
-
-**Usage**
-
-```php
-zb:game msg <message 1>, <message 2>, ...
-zb:game type <playing, streaming, listening, watching>
-zb:game url <twitch url>
-zb:game reset
-```
-
-
-## cmdlogchan
-
-> Set command log channel
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | SETTING |
-| Aliases | cmdlog |
-
-**Usage**
-
-```php
-zb:cmdlogchan <channel>
-```
-
-
-## voicelogchan
-
-> Set voice log channel
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | SETTING |
-| Aliases | voicelog |
-
-**Usage**
-
-```php
-zb:voicelogchan <channel>
-```
-
-
-## msgchan
-
-> Set a text channel as notification message channel
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | SETTING |
-| Aliases | notifychan |
-
-**Usage**
-
-```php
-zb:msgchan (<name/ID>)
-zb:msgchan reset
-```
-
-
-## joinmsg
-
-> Set a message appearing in notification channel when new member joins the guild
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | SETTING |
-| Aliases | joinmessage |
-
-**Usage**
-
-```php
-zb:joinmsg <message ([m] -> member, [g] -> guild>
-```
-
-
-## leavemsg
-
-> Set a message appearing in notification channel when member leaves the guild
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | SETTING |
-| Aliases | leavemessage |
-
-**Usage**
-
-```php
-zb:leavemsg <message ([m] -> member, [g] -> guild>
-```
-
-
-## link
-
-> Link voice channels with text channels
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | SETTING |
-| Aliases | ln |
-
-**Usage**
-
-```php
-zb:link <vchan> <tchan>
-zb:link reset <vchan> <tchan>
-zb:link list
+zb:restart
 ```
 
 
 
 ## FUN
 
-## rand6
+### cat
+
+> ðŸ˜¼
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | cats |
+
+**Usage**
+
+```php
+zb:cat
+```
+
+
+### lewd
+
+> [R18 | NSFW]  ðŸ’¦
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | hentai |
+
+**Usage**
+
+```php
+zb:lewd
+zb:lewd enable/disable
+```
+
+
+### rand6
 
 > Play RANDOM6SIEGEÂ© game
 
@@ -798,37 +465,370 @@ zb:rand6 help
 ```
 
 
-## cat
 
-> ðŸ˜¼
+## MODERATION
+
+### clear
+
+> Clear an ammount of messages in a chat
 
 | | |
 | --------- | --------- |
-| Permission | 0 |
-| Group | FUN |
-| Aliases | cats |
+| Permission | 4 |
+| Group | MODERATION |
+| Aliases | purge, clean |
 
 **Usage**
 
 ```php
-zb:cat
+zb:clear <ammount>
+zb:clear <ammount> <user>
+zb:prefix
 ```
 
 
-## lewd
+### mvall
 
-> [R18 | NSFW]  ðŸ’¦
+> Move all members in current channel to another
 
 | | |
 | --------- | --------- |
-| Permission | 0 |
-| Group | FUN |
-| Aliases | hentai |
+| Permission | 2 |
+| Group | MODERATION |
+| Aliases | moveall, mv |
 
 **Usage**
 
 ```php
-zb:lewd
-zb:lewd enable/disable
+zb:mvall <channel>
+```
+
+
+### report
+
+> Report a user or get information about recent reports
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | MODERATION |
+| Aliases | rep |
+
+**Usage**
+
+```php
+zb:report <VictimID/Mention>
+zb:report list <ID/Mention>
+```
+
+
+### vkick
+
+> Kick a member out of its current voice channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | MODERATION |
+| Aliases | voicekick |
+
+**Usage**
+
+```php
+zb:vkick <Member mention/ID/name>
+```
+
+
+
+## SETTING
+
+### cmdlogchan
+
+> Set command log channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | cmdlog |
+
+**Usage**
+
+```php
+zb:cmdlogchan <channel>
+```
+
+
+### game
+
+> Set messages the bot should show in playing text
+
+| | |
+| --------- | --------- |
+| Permission | 999 |
+| Group | SETTING |
+| Aliases | playing, botmsg |
+
+**Usage**
+
+```php
+zb:game msg <message 1>, <message 2>, ...
+zb:game type <playing, streaming, listening, watching>
+zb:game url <twitch url>
+zb:game reset
+```
+
+
+### joinmsg
+
+> Set a message appearing in notification channel when new member joins the guild
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | joinmessage |
+
+**Usage**
+
+```php
+zb:joinmsg <message ([m] -> member, [g] -> guild>
+```
+
+
+### leavemsg
+
+> Set a message appearing in notification channel when member leaves the guild
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | leavemessage |
+
+**Usage**
+
+```php
+zb:leavemsg <message ([m] -> member, [g] -> guild>
+```
+
+
+### link
+
+> Link voice channels with text channels
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | ln |
+
+**Usage**
+
+```php
+zb:link <vchan> <tchan>
+zb:link reset <vchan> <tchan>
+zb:link list
+```
+
+
+### msgchan
+
+> Set a text channel as notification message channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | notifychan |
+
+**Usage**
+
+```php
+zb:msgchan (<name/ID>)
+zb:msgchan reset
+```
+
+
+### perms
+
+> Set the permission levels for specific roles
+
+| | |
+| --------- | --------- |
+| Permission | 5 |
+| Group | SETTING |
+| Aliases | permroles, perm, permlvl |
+
+**Usage**
+
+```php
+zb:perms <LVL>, <role1>, <role2>, ...
+zb:perms list
+zb:perms reset <lvl>
+```
+
+
+### voicelogchan
+
+> Set voice log channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | SETTING |
+| Aliases | voicelog |
+
+**Usage**
+
+```php
+zb:voicelogchan <channel>
+```
+
+
+
+## CHAT
+
+### gif
+
+> Display some gifs from giphy
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | jif |
+
+**Usage**
+
+```php
+zb:gif <search query> (-i=<index>)
+```
+
+
+### quote
+
+> Quote a message of any channel in the guild
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | q |
+
+**Usage**
+
+```php
+zb:user <messageID>
+```
+
+
+### say
+
+> Send an embed message with the bot
+
+| | |
+| --------- | --------- |
+| Permission | 2 |
+| Group | CHAT |
+| Aliases | saymsg |
+
+**Usage**
+
+```php
+zb:say <message>
+zb:say -e <message>
+zb:say -e:<color> <message>
+zb:say colors
+```
+
+
+### stups
+
+> Send someone a nudge with the bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | nudge, msg, pn |
+
+**Usage**
+
+```php
+zb:stups <user> <message>
+```
+
+
+### suggest
+
+> Submit your guggestions about this bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | wish |
+
+**Usage**
+
+```php
+zb:suggest <message>
+```
+
+
+### urbandict
+
+> Get a definition from urban dictionary
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | udict, ud |
+
+**Usage**
+
+```php
+zb:urbandict
+zb:urbandict <query> (-i=<index>)
+```
+
+
+### vote
+
+> Create a vote
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | poll |
+
+**Usage**
+
+```php
+zb:vote <title> | <answer 1> | <answer 2> | <...>
+zb:vote close
+```
+
+
+
+## DEBUG
+
+### test
+
+> Just for testing purposes
+
+| | |
+| --------- | --------- |
+| Permission | 999 |
+| Group | DEBUG |
+| Aliases |  |
+
+**Usage**
+
+```php
+no help
 ```
 
