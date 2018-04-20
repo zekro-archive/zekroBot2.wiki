@@ -4,6 +4,32 @@
 
 # Commands index
 
+### ADMIN
+
+- [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
+- [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
+- [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
+
+### CHAT
+
+- [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
+- [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
+- [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
+- [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
+- [suggest](https://github.com/zekroTJA/zekroBot2/wiki/Commands#suggest)
+- [urbandict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#urbandict)
+- [vote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vote)
+
+### DEBUG
+
+- [test](https://github.com/zekroTJA/zekroBot2/wiki/Commands#test)
+
+### FUN
+
+- [cat](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cat)
+- [lewd](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lewd)
+- [rand6](https://github.com/zekroTJA/zekroBot2/wiki/Commands#rand6)
+
 ### GUILDADMIN
 
 - [autochannel](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autochannel)
@@ -25,18 +51,6 @@
 - [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
 - [xp](https://github.com/zekroTJA/zekroBot2/wiki/Commands#xp)
 
-### ADMIN
-
-- [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
-- [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
-- [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
-
-### FUN
-
-- [cat](https://github.com/zekroTJA/zekroBot2/wiki/Commands#cat)
-- [lewd](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lewd)
-- [rand6](https://github.com/zekroTJA/zekroBot2/wiki/Commands#rand6)
-
 ### MODERATION
 
 - [clear](https://github.com/zekroTJA/zekroBot2/wiki/Commands#clear)
@@ -55,24 +69,274 @@
 - [perms](https://github.com/zekroTJA/zekroBot2/wiki/Commands#perms)
 - [voicelogchan](https://github.com/zekroTJA/zekroBot2/wiki/Commands#voicelogchan)
 
-### CHAT
-
-- [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
-- [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
-- [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
-- [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
-- [suggest](https://github.com/zekroTJA/zekroBot2/wiki/Commands#suggest)
-- [urbandict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#urbandict)
-- [vote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#vote)
-
-### DEBUG
-
-- [test](https://github.com/zekroTJA/zekroBot2/wiki/Commands#test)
-
 
 ---
 
 # Commands
+
+## ADMIN
+
+### broadcast
+
+> Send messages to all servers or server owners
+
+| | |
+| --------- | --------- |
+| Permission | 999 |
+| Group | ADMIN |
+| Aliases | bcast, bc |
+
+**Usage**
+
+```php
+zb:broadcast owners <msg>
+zb:broadcast all <msg>```
+
+
+### eval
+
+> evaluate code with this command
+
+| | |
+| --------- | --------- |
+| Permission | 999 |
+| Group | ADMIN |
+| Aliases | evaluate, exec |
+
+**Usage**
+
+```php
+zb:eval <js code>
+zb:eval objects
+```
+
+
+### restart
+
+> Restart the bot
+
+| | |
+| --------- | --------- |
+| Permission | 100 |
+| Group | ADMIN |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:restart
+```
+
+
+
+## CHAT
+
+### gif
+
+> Display some gifs from giphy
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | jif |
+
+**Usage**
+
+```php
+zb:gif <search query> (-i=<index>)
+```
+
+
+### quote
+
+> Quote a message of any channel in the guild
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | q |
+
+**Usage**
+
+```php
+zb:user <messageID>
+```
+
+
+### say
+
+> Send an embed message with the bot
+
+| | |
+| --------- | --------- |
+| Permission | 2 |
+| Group | CHAT |
+| Aliases | saymsg |
+
+**Usage**
+
+```php
+zb:say <message>
+zb:say -e <message>
+zb:say -e:<color> <message>
+zb:say colors
+```
+
+
+### stups
+
+> Send someone a nudge with the bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | nudge, msg, pn |
+
+**Usage**
+
+```php
+zb:stups <user> <message>
+```
+
+
+### suggest
+
+> Submit your guggestions about this bot
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | wish |
+
+**Usage**
+
+```php
+zb:suggest <message>
+```
+
+
+### urbandict
+
+> Get a definition from urban dictionary
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | udict, ud |
+
+**Usage**
+
+```php
+zb:urbandict
+zb:urbandict <query> (-i=<index>)
+```
+
+
+### vote
+
+> Create a vote
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | poll |
+
+**Usage**
+
+```php
+zb:vote <title> | <answer 1> | <answer 2> | <...>
+zb:vote close
+```
+
+
+
+## DEBUG
+
+### test
+
+> Just for testing purposes
+
+| | |
+| --------- | --------- |
+| Permission | 999 |
+| Group | DEBUG |
+| Aliases |  |
+
+**Usage**
+
+```php
+no help
+```
+
+
+
+## FUN
+
+### cat
+
+> ðŸ˜¼
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | cats |
+
+**Usage**
+
+```php
+zb:cat
+```
+
+
+### lewd
+
+> [R18 | NSFW]  ðŸ’¦
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | hentai |
+
+**Usage**
+
+```php
+zb:lewd
+zb:lewd enable/disable
+```
+
+
+### rand6
+
+> Play RANDOM6SIEGEÂ© game
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | r, r6 |
+
+**Usage**
+
+```php
+zb:rand6 d
+zb:rand6 a
+zb:rand6 r
+zb:rand6 list
+zb:rand6 listops
+zb:rand6 setops <URL>
+zb:rand6 rules
+zb:rand6 help
+```
+
+
 
 ## GUILDADMIN
 
@@ -349,123 +613,6 @@ zb:xp list
 
 
 
-## ADMIN
-
-### broadcast
-
-> Send messages to all servers or server owners
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | ADMIN |
-| Aliases | bcast, bc |
-
-**Usage**
-
-```php
-zb:broadcast owners <msg>
-zb:broadcast all <msg>```
-
-
-### eval
-
-> evaluate code with this command
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | ADMIN |
-| Aliases | evaluate, exec |
-
-**Usage**
-
-```php
-zb:eval <js code>
-zb:eval objects
-```
-
-
-### restart
-
-> Restart the bot
-
-| | |
-| --------- | --------- |
-| Permission | 100 |
-| Group | ADMIN |
-| Aliases |  |
-
-**Usage**
-
-```php
-zb:restart
-```
-
-
-
-## FUN
-
-### cat
-
-> ðŸ˜¼
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | FUN |
-| Aliases | cats |
-
-**Usage**
-
-```php
-zb:cat
-```
-
-
-### lewd
-
-> [R18 | NSFW]  ðŸ’¦
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | FUN |
-| Aliases | hentai |
-
-**Usage**
-
-```php
-zb:lewd
-zb:lewd enable/disable
-```
-
-
-### rand6
-
-> Play RANDOM6SIEGEÂ© game
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | FUN |
-| Aliases | r, r6 |
-
-**Usage**
-
-```php
-zb:rand6 d
-zb:rand6 a
-zb:rand6 r
-zb:rand6 list
-zb:rand6 listops
-zb:rand6 setops <URL>
-zb:rand6 rules
-zb:rand6 help
-```
-
-
-
 ## MODERATION
 
 ### clear
@@ -683,152 +830,5 @@ zb:perms reset <lvl>
 
 ```php
 zb:voicelogchan <channel>
-```
-
-
-
-## CHAT
-
-### gif
-
-> Display some gifs from giphy
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | jif |
-
-**Usage**
-
-```php
-zb:gif <search query> (-i=<index>)
-```
-
-
-### quote
-
-> Quote a message of any channel in the guild
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | q |
-
-**Usage**
-
-```php
-zb:user <messageID>
-```
-
-
-### say
-
-> Send an embed message with the bot
-
-| | |
-| --------- | --------- |
-| Permission | 2 |
-| Group | CHAT |
-| Aliases | saymsg |
-
-**Usage**
-
-```php
-zb:say <message>
-zb:say -e <message>
-zb:say -e:<color> <message>
-zb:say colors
-```
-
-
-### stups
-
-> Send someone a nudge with the bot
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | nudge, msg, pn |
-
-**Usage**
-
-```php
-zb:stups <user> <message>
-```
-
-
-### suggest
-
-> Submit your guggestions about this bot
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | wish |
-
-**Usage**
-
-```php
-zb:suggest <message>
-```
-
-
-### urbandict
-
-> Get a definition from urban dictionary
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | udict, ud |
-
-**Usage**
-
-```php
-zb:urbandict
-zb:urbandict <query> (-i=<index>)
-```
-
-
-### vote
-
-> Create a vote
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | poll |
-
-**Usage**
-
-```php
-zb:vote <title> | <answer 1> | <answer 2> | <...>
-zb:vote close
-```
-
-
-
-## DEBUG
-
-### test
-
-> Just for testing purposes
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | DEBUG |
-| Aliases |  |
-
-**Usage**
-
-```php
-no help
 ```
 
