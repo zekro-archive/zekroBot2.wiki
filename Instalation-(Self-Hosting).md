@@ -1,27 +1,92 @@
-### Requirements
+## Requirements
 
+- Git
 - Node.js >= v. 3.6
+- NPM
 - MySql Database Server
+- screen *(recommendet)*
 
-### Step-By-Step Installation
+---
 
-Just clone the project somewhere on your system
+## Installation with `start.bash` script
 
+1. Download the [**`start.bash`**](https://github.com/zekroTJA/zekroBot2/blob/dev/start.bash) script and put it in the direction you want to install the bot in:  
 ```
-$ git clone https://github.com/zekrotja/zekroBot2
+$ wget https://raw.githubusercontent.com/zekroTJA/zekroBot2/dev/start.bash
 ```
-*If you have forked the project you need your own username and repository name obviously instead of `/zekrotja/zekroBot2`.*
 
-Then, you need to install all npm-packages
+2. Execute the script with
+```
+$ bash start.bash
+```
+
+Then, the script will automatically download the repository into the scripts folder, checkout into dev branch, install node modules and generate config, which will be opened after setup to enter your preferences and credentials.
+
+After that, you can start the bot with
+```
+$ bash start.bash
+```
+
+The script will look for updates in the dev repository and will automatically download them at each start of the bot.
+The bot will be run in an automatically generated loop script running in a screen session, which can be also resumed and stopped with the script.
+
+Get more information using `--help` argument:
+```
+$ bash start.bash --help
+```
+
+
+## Step-by-step manual installation 
+
+1. Clone the repository with  
+```
+$ git clone https://github.com/zekroTJA/zekroBot2
+```
+
+2. Checkout to dev branch 
+```
+$ git checkout dev
+```
+
+3. Install required node modules
 ```
 $ npm install
 ```
 
-After that, open up the **`config.json`** file. Enter there your bot account credentials, your User ID to set you as the host of the bot, and the MySql credentials.
+4. Start the bot for generating config. This will throw an error, that the config file could not be loaded. Just ignore that and edit the config with your editor.  
+```
+$ npm start && nano config.json
+```  
+> If you are using an other editor, use this instead of `nano` of course.
 
-Then you should set up your MySql Database for the bot.
+5. Start the bot with
+```
+$ npm start
+```
 
-### MySql Database Setup
+If you want to start the bot in a screen process, you need t oinstall screen first, if not installed:
+```
+$ apt install screen
+```
+
+Then, you should also create a loop script, which restarts the bot if it loses connection or crashes unexpectedly:
+> File: `run.sh`
+```bash
+#!/bin/bash
+
+while true; do
+    npm start
+done
+```
+Then, start the script in screen with
+```
+$ screen -L -S zekroBot bash run.bash
+```
+> `-L` creates a file named `screenlog.0` which logs the output of the screen and `-S` sets the name of the screen to use for resuming and stopping the screen.
+
+---
+
+## MySql Database Setup
 
 Just login to a web interface like PhpMyAdmin and import the [**`zekroBot2.sql`**](https://github.com/zekroTJA/zekroBot2/blob/master/zekroBot2.sql) file you can find in the root directory of the repository, or execute the code in that file.
 
