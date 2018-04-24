@@ -429,7 +429,8 @@ zb:linkflag
 zb:linkflag <link> 0/1/-
 0 - will set the link flag to FORBIT
 1 - will set the link flag to ALLOW
-- - will remove the link from list```
+- - will remove the link from list
+```
 
 
 ### prefix
