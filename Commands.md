@@ -36,6 +36,7 @@
 - [autorole](https://github.com/zekroTJA/zekroBot2/wiki/Commands#autorole)
 - [ban](https://github.com/zekroTJA/zekroBot2/wiki/Commands#ban)
 - [kick](https://github.com/zekroTJA/zekroBot2/wiki/Commands#kick)
+- [linkflag](https://github.com/zekroTJA/zekroBot2/wiki/Commands#linkflag)
 - [prefix](https://github.com/zekroTJA/zekroBot2/wiki/Commands#prefix)
 
 ### MISC
@@ -409,6 +410,26 @@ zb:ban <Member mention/ID> <reason>
 ```php
 zb:kick <Member mention/ID> <reason>
 ```
+
+
+### linkflag
+
+> Get, add or remove linkflags
+
+| | |
+| --------- | --------- |
+| Permission | 3 |
+| Group | GUILDADMIN |
+| Aliases | lf, flag |
+
+**Usage**
+
+```php
+zb:linkflag
+zb:linkflag <link> 0/1/-
+0 - will set the link flag to FORBIT
+1 - will set the link flag to ALLOW
+- - will remove the link from list```
 
 
 ### prefix
