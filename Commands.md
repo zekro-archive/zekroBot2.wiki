@@ -12,6 +12,7 @@
 
 ### CHAT
 
+- [dict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#dict)
 - [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
 - [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
 - [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
@@ -49,6 +50,7 @@
 - [music](https://github.com/zekroTJA/zekroBot2/wiki/Commands#music)
 - [passgen](https://github.com/zekroTJA/zekroBot2/wiki/Commands#passgen)
 - [pastebin](https://github.com/zekroTJA/zekroBot2/wiki/Commands#pastebin)
+- [uptime](https://github.com/zekroTJA/zekroBot2/wiki/Commands#uptime)
 - [user](https://github.com/zekroTJA/zekroBot2/wiki/Commands#user)
 - [xp](https://github.com/zekroTJA/zekroBot2/wiki/Commands#xp)
 
@@ -131,6 +133,23 @@ zb:restart
 
 
 ## CHAT
+
+### dict
+
+> Translate something with dict.cc
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | translate, dictcc, dcc |
+
+**Usage**
+
+```php
+zb:dict <from> <to> <text>
+```
+
 
 ### gif
 
@@ -426,7 +445,8 @@ zb:kick <Member mention/ID> <reason>
 
 ```php
 zb:linkflag
-zb:linkflag <link> 0/1/-
+zb:linkflag <current_link_pattern> <new_link_pattern>
+zb:linkflag <link_pattern> 0/1/-
 0 - will set the link flag to FORBIT
 1 - will set the link flag to ALLOW
 - - will remove the link from list
@@ -576,7 +596,8 @@ Safety Levels:
 1 - simple
 2 - normal
 3 - heavy
-4 - ultra heavy```
+4 - ultra heavy
+```
 
 
 ### pastebin
@@ -592,8 +613,25 @@ Safety Levels:
 **Usage**
 
 ```php
-zb:pastebin [-t="some title"] [-l=language] <your code here>
+zb:pastebin [-t "some title"] [-l language] <your code here>
 // Available languages are listed on https://pastebin.com/api#5.
+```
+
+
+### uptime
+
+> Get uptime and bot stats since last restart
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | up, stats, botstats |
+
+**Usage**
+
+```php
+zb:uptime
 ```
 
 
