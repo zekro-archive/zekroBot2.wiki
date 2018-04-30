@@ -14,6 +14,7 @@
 
 - [dict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#dict)
 - [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
+- [lobby](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lobby)
 - [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
 - [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
 - [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
@@ -165,6 +166,24 @@ zb:dict <from> <to> <text>
 
 ```php
 zb:gif <search query> (-i=<index>)
+```
+
+
+### lobby
+
+> CReate a lobby where people can join
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases |  |
+
+**Usage**
+
+```php
+zb:lobby (-t <title>) (-max <max participants>) (-expire <expire time in minutes>) <message>
+zb:lobby close
 ```
 
 
