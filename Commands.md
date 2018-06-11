@@ -6,7 +6,6 @@
 
 ### ADMIN
 
-- [broadcast](https://github.com/zekroTJA/zekroBot2/wiki/Commands#broadcast)
 - [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
 - [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
 
@@ -15,6 +14,7 @@
 - [dict](https://github.com/zekroTJA/zekroBot2/wiki/Commands#dict)
 - [gif](https://github.com/zekroTJA/zekroBot2/wiki/Commands#gif)
 - [lobby](https://github.com/zekroTJA/zekroBot2/wiki/Commands#lobby)
+- [private](https://github.com/zekroTJA/zekroBot2/wiki/Commands#private)
 - [quote](https://github.com/zekroTJA/zekroBot2/wiki/Commands#quote)
 - [say](https://github.com/zekroTJA/zekroBot2/wiki/Commands#say)
 - [stups](https://github.com/zekroTJA/zekroBot2/wiki/Commands#stups)
@@ -79,23 +79,6 @@
 # Commands
 
 ## ADMIN
-
-### broadcast
-
-> Send messages to all servers or server owners
-
-| | |
-| --------- | --------- |
-| Permission | 999 |
-| Group | ADMIN |
-| Aliases | bcast, bc |
-
-**Usage**
-
-```php
-zb:broadcast owners <msg>
-zb:broadcast all <msg>```
-
 
 ### eval
 
@@ -184,6 +167,23 @@ zb:gif <search query> (-i=<index>)
 ```php
 zb:lobby (-t <title>) (-max <max participants>) (-expire <expire time in minutes>) <message>
 zb:lobby close
+```
+
+
+### private
+
+> CReate a lobby where people can join
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | pt, meeting, privatetalk |
+
+**Usage**
+
+```php
+zb:private <member1> <member2> <member3>
 ```
 
 
