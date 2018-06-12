@@ -6,7 +6,7 @@
 
 ### ADMIN
 
-- [eval](https://github.com/zekroTJA/zekroBot2/wiki/Commands#eval)
+- [eval](#eval)
 - [restart](https://github.com/zekroTJA/zekroBot2/wiki/Commands#restart)
 
 ### CHAT
