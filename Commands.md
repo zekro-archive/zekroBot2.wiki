@@ -11,7 +11,6 @@
 
 ### CHAT
 
-- [apis](#apis)
 - [dict](#dict)
 - [gif](#gif)
 - [lobby](#lobby)
@@ -32,6 +31,7 @@
 - [cat](#cat)
 - [lewd](#lewd)
 - [rand6](#rand6)
+- [tombstone](#tombstone)
 
 ### GUILDADMIN
 
@@ -44,6 +44,7 @@
 
 ### MISC
 
+- [apis](#apis)
 - [bf](#bf)
 - [bug](#bug)
 - [guild](#guild)
@@ -120,24 +121,6 @@ zb:restart
 
 
 ## CHAT
-
-### apis
-
-> Check API status
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | CHAT |
-| Aliases | api |
-
-**Usage**
-
-```php
-zb:api
-
-```
-
 
 ### dict
 
@@ -412,6 +395,26 @@ zb:rand6 help
 ```
 
 
+### tombstone
+
+> Check API status
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | FUN |
+| Aliases | tomb, ts |
+
+**Usage**
+
+```php
+zb:tombstone <line1>
+<line2>
+...
+
+```
+
+
 
 ## GUILDADMIN
 
@@ -534,6 +537,24 @@ zb:prefix
 
 
 ## MISC
+
+### apis
+
+> Check API status
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | api |
+
+**Usage**
+
+```php
+zb:api
+
+```
+
 
 ### bf
 
