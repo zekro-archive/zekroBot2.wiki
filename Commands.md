@@ -11,6 +11,7 @@
 
 ### CHAT
 
+- [apis](#apis)
 - [dict](#dict)
 - [gif](#gif)
 - [lobby](#lobby)
@@ -119,6 +120,24 @@ zb:restart
 
 
 ## CHAT
+
+### apis
+
+> Check API status
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | CHAT |
+| Aliases | api |
+
+**Usage**
+
+```php
+zb:api
+
+```
+
 
 ### dict
 
