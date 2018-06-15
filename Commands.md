@@ -60,6 +60,7 @@
 ### MODERATION
 
 - [clear](#clear)
+- [mute](#mute)
 - [mvall](#mvall)
 - [report](#report)
 - [vkick](#vkick)
@@ -784,6 +785,25 @@ zb:xp list
 zb:clear <ammount>
 zb:clear <ammount> <user>
 zb:prefix
+
+```
+
+
+### mute
+
+> Mute users that they can not write anymore in text channels
+
+| | |
+| --------- | --------- |
+| Permission | 3 |
+| Group | MODERATION |
+| Aliases | unmute |
+
+**Usage**
+
+```php
+zb:mute
+zb:mute <member>
 
 ```
 
