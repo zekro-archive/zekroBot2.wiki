@@ -31,7 +31,6 @@
 - [cat](#cat)
 - [lewd](#lewd)
 - [rand6](#rand6)
-- [tombstone](#tombstone)
 
 ### GUILDADMIN
 
@@ -44,7 +43,6 @@
 
 ### MISC
 
-- [apis](#apis)
 - [bf](#bf)
 - [bug](#bug)
 - [guild](#guild)
@@ -60,7 +58,6 @@
 ### MODERATION
 
 - [clear](#clear)
-- [mute](#mute)
 - [mvall](#mvall)
 - [report](#report)
 - [vkick](#vkick)
@@ -396,26 +393,6 @@ zb:rand6 help
 ```
 
 
-### tombstone
-
-> Check API status
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | FUN |
-| Aliases | tomb, ts |
-
-**Usage**
-
-```php
-zb:tombstone <line1>
-<line2>
-...
-
-```
-
-
 
 ## GUILDADMIN
 
@@ -538,24 +515,6 @@ zb:prefix
 
 
 ## MISC
-
-### apis
-
-> Check API status
-
-| | |
-| --------- | --------- |
-| Permission | 0 |
-| Group | MISC |
-| Aliases | api |
-
-**Usage**
-
-```php
-zb:api
-
-```
-
 
 ### bf
 
@@ -785,25 +744,6 @@ zb:xp list
 zb:clear <ammount>
 zb:clear <ammount> <user>
 zb:prefix
-
-```
-
-
-### mute
-
-> Mute users that they can not write anymore in text channels
-
-| | |
-| --------- | --------- |
-| Permission | 3 |
-| Group | MODERATION |
-| Aliases | unmute |
-
-**Usage**
-
-```php
-zb:mute
-zb:mute <member>
 
 ```
 
