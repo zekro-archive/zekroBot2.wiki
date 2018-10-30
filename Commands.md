@@ -508,6 +508,7 @@ zb:kick <Member mention/ID> <reason>
 
 ```php
 zb:linkflag
+zb:linkflag purge
 zb:linkflag <current_link_pattern> <new_link_pattern>
 zb:linkflag <link_pattern> 0/1/-
 0 - will set the link flag to FORBIT
