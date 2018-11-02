@@ -51,6 +51,7 @@
 - [id](#id)
 - [info](#info)
 - [music](#music)
+- [orga](#orga)
 - [passgen](#passgen)
 - [pastebin](#pastebin)
 - [uptime](#uptime)
@@ -663,6 +664,25 @@ zb:info
 
 ```php
 zb:music
+
+```
+
+
+### orga
+
+> Automatically send organization invites to people by command
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | ghorga, orgs, org, orgas |
+
+**Usage**
+
+```php
+zb:mute
+zb:mute <member>
 
 ```
 
