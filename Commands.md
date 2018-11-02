@@ -681,8 +681,9 @@ zb:music
 **Usage**
 
 ```php
-zb:mute
-zb:mute <member>
+zb:orga <username>
+zb:orga setup
+zb:orga remove
 
 ```
 
