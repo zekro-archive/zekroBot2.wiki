@@ -579,7 +579,7 @@ zb:bf -c <code> [-i "<input>"] [-v] [-b <cellsize>]
 
 ### bug
 
-> Get info how to submit a bug or suggestion
+> Submit an issue on GitHub with the bot
 
 | | |
 | --------- | --------- |
